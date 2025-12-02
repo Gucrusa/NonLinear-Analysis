@@ -66,7 +66,7 @@ nonlinear-data-analysis/
 │   ├── 10_complex_networks_basics/
 │   ├── 11_functional_and_climate_networks/
 │   └── 12_network_based_time_series/
-├── src/
+'''├── src/
 │   └── nltools/
 │       ├── __init__.py
 │       ├── embedding.py       # phase space reconstruction
@@ -79,4 +79,4 @@ nonlinear-data-analysis/
 ├── data/
 │   ├── synthetic/             # logistic map, Lorenz, etc.
 │   └── real/                  # climate / environmental / agricultural data
-└── docs/                      # (optional) short theory summaries
+└── docs/                      # (optional) short theory summaries'''
