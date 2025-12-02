@@ -54,7 +54,6 @@ nonlinear-data-analysis/
 ├── requirements.txt           # Python dependencies (optional but recommended)
 ├── notebooks/
 │   ├── 01_basic_dynamical_systems/
-│   │   └── 01_overview_logistic_map.ipynb
 │   ├── 02_dimensions_and_fractals/
 │   ├── 03_symbolic_dynamics/
 │   ├── 04_phase_space_and_embedding/
@@ -66,17 +65,3 @@ nonlinear-data-analysis/
 │   ├── 10_complex_networks_basics/
 │   ├── 11_functional_and_climate_networks/
 │   └── 12_network_based_time_series/
-'''├── src/
-│   └── nltools/
-│       ├── __init__.py
-│       ├── embedding.py       # phase space reconstruction
-│       ├── lyapunov.py
-│       ├── fractals.py
-│       ├── recurrence.py      # recurrence plots & RQA
-│       ├── regime_transitions.py
-│       ├── synchronization.py
-│       └── networks.py
-├── data/
-│   ├── synthetic/             # logistic map, Lorenz, etc.
-│   └── real/                  # climate / environmental / agricultural data
-└── docs/                      # (optional) short theory summaries'''
